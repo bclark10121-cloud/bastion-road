@@ -56,6 +56,6 @@ Updated 2026-11-21. BC decides the order.
 
 - 2026-11-20, 3:51 PM: "start .2". Picks for plan v2: landscape only, fight first, keep Blaster, Drone Bay, Arc Coil and Mortar, 6 levels for 1.0.
 
-- 2026-11-20, 3:43 PM: after playing 0.1.0, "its just ok". Wants it much closer to Kingdom Rush and less old school.
+- 2026-11-20, 3:43 PM: after playing 0.1.0, "its just ok". Wants it much closer to a modern tower defense and less old school.
 
 - 2026-11-20: sci-fi outpost, clean toy render, lives and defeat, towers only for the MVP, keep the name Bastion Road, no bosses, heroes next. "yes" to approve the plan and build 0.1.
